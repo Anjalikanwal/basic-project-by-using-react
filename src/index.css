@@ -1,0 +1,28 @@
+@import "tailwindcss";
+.btn-container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  background-color: peachpuff;
+  margin-top: 2px;
+  
+
+}
+.bby{
+ width: 100vh;
+ height: 100vh;
+}
+button{
+  color:aliceblue;
+  border-radius: 3px;
+  padding:5px 10px
+}
+.btn-red{
+  background-color: red;
+}
+.btn-blue{
+  background-color: blue;
+}
+.btn-green{
+  background-color: green;
+}
